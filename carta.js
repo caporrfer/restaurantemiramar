@@ -1,0 +1,130 @@
+// Datos de la carta extraídos de los PDFs oficiales del Restaurante Miramar.
+// Estructurado en categorías para renderizar de forma editable.
+
+window.CARTA = [
+  {
+    id: "moluscos",
+    title: "Moluscos y mariscos",
+    note: "Producto fresco del día — lonja de Huelva",
+    items: [
+      { name: "Coquinas", desc: "Al ajillo, en su jugo (250 gr.)", price: "16,50 €", tag: "Clásico" },
+      { name: "Chirlas", desc: "A la marinera (300 gr.)", price: "18,50 €" },
+      { name: "Gambas grandes", desc: "Cocidas o a la plancha", price: "21 / 32 €", tag: "Recomendado" },
+      { name: "Langostinos", desc: "Cocidos o a la plancha", price: "24 / 36,50 €" },
+      { name: "Colas de gambas al ajillo", desc: "Salteadas con guindilla (225 gr.)", price: "19,00 €" },
+      { name: "Colas de gambas fritas", desc: "Rebozadas crujientes (225 gr.)", price: "19,00 €" },
+    ],
+  },
+  {
+    id: "entrantes-frios",
+    title: "Entrantes fríos",
+    items: [
+      { name: "Salmorejo con jamón ibérico", desc: "100 % bellota, huevo cocido y AOVE", price: "12,50 €" },
+      { name: "Ensaladilla de gamba", desc: "Receta de la casa", price: "" },
+      { name: "Tomate Miramar", desc: "Tomate de la huerta, ventresca y AOVE", price: "8,00 €" },
+      { name: "Gazpacho andaluz", desc: "Casero, servido frío (370 ml.)", price: "5,50 €" },
+      { name: "Pimentada", desc: "Pimientos asados con bonito", price: "10,00 €" },
+      { name: "Ensalada mixta", desc: "Lechuga, tomate, atún, huevo, cebolleta", price: "13,00 €" },
+    ],
+  },
+  {
+    id: "entrantes-calientes",
+    title: "Entrantes calientes",
+    items: [
+      { name: "Croquetas de jamón ibérico", desc: "Casa, bellota 100 %", price: "9,50 / 16 €", tag: "Producto de la casa" },
+      { name: "Croquetas de puchero", desc: "Receta tradicional", price: "8 / 14 €" },
+      { name: "Tortillitas de bacalao", desc: "Receta gaditana, crujientes", price: "9,60 / 15 €" },
+      { name: "Pulpo a la gallega", desc: "Cachelos, pimentón y AOVE", price: "12,60 / 21 €", tag: "Clásico" },
+      { name: "Espárrago relleno de rape", desc: "Con gambas y espinacas (uni.)", price: "5,50 €" },
+      { name: "Albóndigas de choco", desc: "En salsa marinera", price: "10,00 €" },
+      { name: "Bacalao al Douro", desc: "Receta lusa", price: "15,00 €" },
+    ],
+  },
+  {
+    id: "fritos",
+    title: "Pescado frito",
+    note: "Fritura andaluza en aceite limpio — Mar y arena",
+    items: [
+      { name: "Acedias", desc: "Suaves y crujientes (180/300 gr.)", price: "7,50 / 12,50 €" },
+      { name: "Chocos en tiras", desc: "Tiernos, al estilo onubense", price: "11 / 18 €", tag: "Recomendado" },
+      { name: "Calamares en anillas", desc: "Rebozados al momento", price: "11 / 18 €" },
+      { name: "Boquerones", desc: "Frescos, fritos enteros", price: "10,50 / 17 €" },
+      { name: "Puntillitas", desc: "Pequeñas y delicadas (180/250 gr.)", price: "11,90 / 19 €" },
+      { name: "Pez araña en adobo", desc: "Filetitos en adobo casero", price: "9,50 / 15 €" },
+      { name: "Huevos de chocos", desc: "Especialidad de la temporada", price: "12,50 / 22 €" },
+    ],
+  },
+  {
+    id: "arroces",
+    title: "Arroces (mín. 2 raciones)",
+    items: [
+      { name: "Arroz a la marinera", desc: "Caldo de pescado, chirlas y gambas", price: "16,00 € / pers.", tag: "Clásico Miramar" },
+      { name: "Paella mixta", desc: "Pollo, mariscos y verduras", price: "14,50 € / pers." },
+      { name: "Arroz con ibérico", desc: "Solomillo de cerdo ibérico", price: "15,00 € / pers." },
+    ],
+  },
+  {
+    id: "pescados",
+    title: "Pescados a la plancha o guisados",
+    note: "Salsas Miramar — al jerez, a la canaleta, en salsa verde, a la vasca",
+    items: [
+      { name: "Corvina al estilo Miramar", desc: "Nata, espárragos, tomate, chirlas y gambas", price: "22,50 / 24,50 €", tag: "Especialidad" },
+      { name: "Atún al Jerez", desc: "Caldo de pescado, vino blanco de Jerez y gambas", price: "90 € / kg.", tag: "Clásico Miramar" },
+      { name: "Merluza a la roteña", desc: "Plancha o guisada (250 gr.)", price: "21 / 23 €" },
+      { name: "Rape", desc: "A la canaleta, vasca o salsa verde", price: "22 / 24 €" },
+      { name: "Lubina (Robalo)", desc: "Plancha, a la sal o al horno", price: "60 / 65 € / kg." },
+      { name: "Rodaballo a la plancha", desc: "Según peso", price: "75 € / kg." },
+      { name: "Lenguado a la plancha", desc: "Con guarnición de patata panadera", price: "75 € / kg.", tag: "Recomendado" },
+      { name: "Salmonete", desc: "A la plancha", price: "70 € / kg." },
+      { name: "Chocos enteros", desc: "Plancha o fritos", price: "50 € / kg." },
+    ],
+  },
+  {
+    id: "carnes",
+    title: "Carnes",
+    items: [
+      { name: "Solomillo de cerdo ibérico", desc: "Plancha o guisado (a la diabla, pimienta verde)", price: "16 / 18,50 €" },
+      { name: "Presa de cerdo ibérico", desc: "Plancha o guisada", price: "19,50 / 22 €" },
+      { name: "Lomo de cerdo ibérico", desc: "Plancha o guisado", price: "12,50 / 14 €" },
+      { name: "Chuletitas de cordero", desc: "A la brasa", price: "16,50 €" },
+      { name: "Entrecot de ternera", desc: "Plancha, con guarnición", price: "24,50 / 27 €" },
+    ],
+  },
+  {
+    id: "chacina",
+    title: "Chacina ibérica",
+    items: [
+      { name: "Jamón ibérico de bellota D.O.", desc: "60 / 100 gr.", price: "15 / 24 €", tag: "Clásico" },
+      { name: "Queso curado de oveja", desc: "80 / 150 gr.", price: "9 / 14,50 €" },
+    ],
+  },
+  {
+    id: "postres",
+    title: "Postres caseros",
+    note: "Repostería propia, elaborada a diario",
+    items: [
+      { name: "Tarta Miramar", desc: "Receta secreta de la casa", price: "5,25 €", tag: "Producto de la casa" },
+      { name: "Tarta de queso con frambuesa", desc: "Cremosa, mermelada casera", price: "5,00 €" },
+      { name: "Tarta de queso, chocolate y almendras", desc: "Versión Miramar", price: "5,00 €" },
+      { name: "Tocino de cielo", desc: "Tradicional andaluz", price: "4,00 €" },
+      { name: "Milhojas con frutos rojos", desc: "Crema pastelera", price: "5,50 €" },
+      { name: "Brownie con helado", desc: "Tibio, con helado de vainilla", price: "5,25 €" },
+      { name: "Flan / Pudding / Arroz con leche", desc: "Postres de cuchara", price: "4 €" },
+    ],
+  },
+  {
+    id: "vinos",
+    title: "Vinos & bebidas",
+    note: "Selección Condado de Huelva, Jerez, Rioja, Ribera, Rías Baixas, Rueda…",
+    items: [
+      { name: "Castillo de Andrade", desc: "Condado de Huelva · Sauvignon Blanc", price: "14,50 €" },
+      { name: "Niebla (semidulce)", desc: "Zalema, Condado de Huelva", price: "14,50 €" },
+      { name: "Pulpo Albariño", desc: "Rías Baixas", price: "18,50 €" },
+      { name: "Analivia Verdejo", desc: "Rueda", price: "15,00 €" },
+      { name: "Arnegui", desc: "Rioja, Tempranillo", price: "15,00 €" },
+      { name: "Cantamañanas", desc: "Ribera del Duero, Tempranillo", price: "16,00 €" },
+      { name: "Moët & Chandon Impérial", desc: "Champagne Brut", price: "55,00 €" },
+      { name: "Manzanilla La Gabriela", desc: "Sanlúcar · 3/8", price: "11,00 €" },
+    ],
+  },
+];
